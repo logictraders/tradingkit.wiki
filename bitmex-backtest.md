@@ -16,8 +16,10 @@ The trade fees (taker or maker) are also rested from base balance every time an 
 Issues:
 
 -implement leverage limits and found checks
+
        https://github.com/QbitArtifacts/tradingkit/issues/56
 
 -calculate liquidation price
+
        https://github.com/QbitArtifacts/tradingkit/issues/58
 
