@@ -14,6 +14,7 @@ When the position amount is reduced PNL is added or rested on the base balance.
 The trade fees (taker or maker) are also rested from base balance every time an order is matched.
 
 Issues:
+
 -implement leverage limits and found checks
        https://github.com/QbitArtifacts/tradingkit/issues/56
 -calculate liquidation price
