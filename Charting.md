@@ -5,10 +5,12 @@ En la imagen de abajo se pueden ver los 3 componentes involucrados y el numero q
 
 Una vez se a ejecutado la estrategia se puede consultar el gráfico en tiempo real abriendo el fichero **"live.html"**  (habrá que publicarlo).
 
-comandos:
-server: python /tradingkit/display/highstock/server/plot_server.py
-estrategia: de la manera habitual (tk --help)
-chart: google-chrome /tradingkit/display/highstock/lib/live.html
+## Comandos:
+1. server: python /tradingkit/display/highstock/server/plot_server.py
+
+2. estrategia: de la manera habitual (tk --help)
+
+3. chart: google-chrome /tradingkit/display/highstock/lib/live.html
 
 Como se puede ver en la imagen el funcionamiento es el siguiente:
 
