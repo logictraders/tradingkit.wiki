@@ -1,16 +1,13 @@
 # PlotServer
-El fichero **"plot_server.py"** se debe ejecutar antes de ejecutar la estrategia ya que debe guardar los eventos desde el principio.
 
-En la imagen de abajo se pueden ver los 3 componentes involucrados y el numero que aparece delante del nombre indica el orden de ejecución.
+En la imagen de abajo se pueden ver los 3 componentes involucrados, el servidor (**PlotServer**), el cliente productor (**HighstockPlotter**) y el cliente consumidor (**live.html**)
 
-Una vez se a ejecutado la estrategia se puede consultar el gráfico en tiempo real abriendo el fichero **"live.html"**  (habrá que publicarlo).
+Una vez se a ejecutado la estrategia se puede consultar el gráfico en tiempo real abriendo el fichero **"live.html"**  (este fichero se va a publicar en el panel).
 
 ## Comandos:
-1. server: python /tradingkit/display/highstock/server/plot_server.py
+1. estrategia: de la manera habitual (tk --help)
 
-2. estrategia: de la manera habitual (tk --help)
-
-3. chart: google-chrome /tradingkit/display/highstock/lib/live.html
+2. chart: google-chrome /tradingkit/display/highstock/lib/live.html
 
 Como se puede ver en la imagen el funcionamiento es el siguiente:
 
